@@ -50,7 +50,7 @@
   "dependencies": {
     "chalk": "^6.0.0",
     "crypto-js": "^4.2.0",
-    "ollama": "0.6.3",
+    "ollama": "0.6.4",
     "openai": "7.4.0"
   },
   "devDependencies": {
